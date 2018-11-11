@@ -8,4 +8,4 @@
        rad na postavljenom objektu, promena boje okruzenja, osvetljenje 
  
   *   Prikaz trenutnog stanja programa : 
-       ![](1.png)
+       ![](/home/andjela/Desktop/Projekat iz RG/RG142-stoni-hokej/Napredak projekta)
