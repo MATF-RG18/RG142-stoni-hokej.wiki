@@ -7,5 +7,5 @@
   *   Plan za narednu nedelju : 
        rad na postavljenom objektu, promena boje okruzenja, osvetljenje 
  
-  *   Prikaz trenutnog stanja programa : 
-       ![](/home/andjela/Desktop/Projekat iz RG/RG142-stoni-hokej/Napredak projekta)
+  *   Prikaz trenutnog stanja programa : ![Prva nedelja](/home/andjela/Desktop/Projekat iz RG/RG142-stoni-hokej/Napredak projekta/1.png)
+       
