@@ -5,5 +5,4 @@ Treci nedeljni izveštaj o radu na projektu
     * Plan za narednu nedelju : modelovanje pozadine (okruzenja) 
 
     * Trenutno stanje programa :
-
-     ![](https://raw.githubusercontent.com/MATF-RG18/RG142-stoni-hokej/master/Napredak%20projekta/3.png)
+ ![](https://raw.githubusercontent.com/MATF-RG18/RG142-stoni-hokej/master/Napredak%20projekta/3.png)
