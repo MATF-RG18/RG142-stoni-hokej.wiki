@@ -6,4 +6,4 @@ Treci nedeljni izveštaj o radu na projektu
 
     * Trenutno stanje programa :
 
-     ![](https://github.com/MATF-RG18/RG142-stoni-hokej/blob/master/Napredak%20projekta/3.png)
+     ![](https://raw.githubusercontent.com/MATF-RG18/RG142-stoni-hokej/master/Napredak%20projekta/3.png)
